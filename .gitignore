@@ -1,0 +1,14 @@
+# Local Android SDK configuration
+local.properties
+
+# Gradle cache and generated files
+.gradle/
+**/build/
+
+# Generated APKs
+*.apk
+*.aab
+
+# Local machine files
+.DS_Store
+Thumbs.db
